@@ -1,0 +1,87 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: monospace;
+    background-image: url(l-intro-1676904465.jpg);
+    background-repeat: no-repeat;
+}
+
+.h2,
+h3 {
+    color: rgb(64, 255, 0) !important;
+    font-family: sans-serif;
+}
+
+#f {
+    width: 100%;
+    height: 100vh;
+    background-color: aqua;
+}
+
+#g {
+    width: 100%;
+    height: 100vh;
+    background-color: aqua;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.navbar {
+    background-color: aqua;
+}
+
+#gas {
+    border-radius: 20px;
+    font-family: monospace;
+}
+
+#gas:hover {
+    transform: scale(1.01);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#about {
+    border-radius: 20px;
+}
+
+#fg {
+    opacity: 0.1;
+}
+
+#fgg {
+    opacity: 0.1;
+}
+
+#fg:hover {
+    opacity: 1;
+}
+
+#fgg:hover {
+    opacity: 1;
+}
+
+#Contact {
+    border-radius: 10px;
+    width: 500px;
+    text-align: center;
+    float: left;
+}
+#Ultimate{
+    width: 500px;
+    border-radius: 10px;
+
+}
+#ts{
+    width: 500px;
+    border-radius: 10px;
+    opacity: 0.6;
+}
+#ts:hover{
+    width: 500px;
+    border-radius: 10px;
+    opacity: 1;
+}
